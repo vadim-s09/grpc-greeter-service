@@ -6,7 +6,6 @@ var builder = WebApplication.CreateBuilder(args);
 // gRPC Service
 builder.Services.AddGrpc();
 
-// Kestrel HTTPS + HTTP/2
 builder.WebHost.ConfigureKestrel(options =>
 {
     options.ListenLocalhost(5001, o =>
