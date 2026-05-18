@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GreeterClient", "GreeterClient\GreeterClient.csproj", "{BA78AA02-798B-6FB6-D357-42C7B18A00B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GreeterServer", "GreeterServer\GreeterServer.csproj", "{08BC1E5F-846E-12FA-4849-7B864CF0416A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA78AA02-798B-6FB6-D357-42C7B18A00B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA78AA02-798B-6FB6-D357-42C7B18A00B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA78AA02-798B-6FB6-D357-42C7B18A00B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA78AA02-798B-6FB6-D357-42C7B18A00B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08BC1E5F-846E-12FA-4849-7B864CF0416A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08BC1E5F-846E-12FA-4849-7B864CF0416A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08BC1E5F-846E-12FA-4849-7B864CF0416A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08BC1E5F-846E-12FA-4849-7B864CF0416A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BDB811B-6BB8-485B-82F9-353B473757DC}
+	EndGlobalSection
+EndGlobal
